@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ca">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f7f2">
+  <title>Diari de la panxa</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="masthead">
+    <div class="shell header-inner">
+      <a class="brand" href="#inici"><span class="brand-icon" data-icon="leaf"></span>Diari de la panxa</a>
+      <nav aria-label="Navegació principal">
+        <a href="#inici" data-icon="home">Inici</a>
+        <a href="#cronologia" data-icon="calendar">Cronologia</a>
+        <a href="#tractaments" data-icon="pill">Tractaments</a>
+        <a href="#resum" data-icon="report">Resum</a>
+      </nav>
+    </div>
+  </header>
+  <main class="shell" id="main"></main>
+  <footer class="shell"><span data-icon="lock"></span> Les dades es guarden en aquest navegador.</footer>
+  <dialog id="editor" aria-labelledby="editor-title">
+    <form id="entry-form">
+      <div class="dialog-head"><h2 id="editor-title"></h2><button class="close" type="button" aria-label="Tanca">×</button></div>
+      <div id="fields"></div>
+      <p class="form-error" id="form-error" role="alert"></p>
+      <div class="dialog-actions"><button type="button" class="secondary cancel">Cancel·la</button><button type="submit" class="primary">Desa</button></div>
+    </form>
+  </dialog>
+  <div id="status" role="status" aria-live="polite"></div>
+</body>
+</html>
